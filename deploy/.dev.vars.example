@@ -1,0 +1,2 @@
+# At least 20 random characters: openssl rand -base64 32
+THISONE_SETUP_CODE=

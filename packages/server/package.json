@@ -1,0 +1,41 @@
+{
+  "name": "@appulse/thisone-server",
+  "version": "0.1.0",
+  "description": "Cloudflare Worker that stores comments and pushes them to connected agents",
+  "homepage": "https://appulse.software/thisone/",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "public",
+    "src",
+    "!**/*.test.*"
+  ],
+  "scripts": {
+    "dev": "wrangler dev --port 8790"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "wrangler": "^4.177.0"
+  },
+  "dependencies": {
+    "@appulse/thisone-protocol": "workspace:*",
+    "hono": "^4.13.19",
+    "zod": "^4.6.7"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppulseSoftware/thisone.git",
+    "directory": "packages/server"
+  }
+}

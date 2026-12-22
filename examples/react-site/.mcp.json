@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "thisone": {
+      "command": "node",
+      "args": [
+        "../../packages/cli/dist/bin.js",
+        "mcp"
+      ],
+      "env": {
+        "THISONE_SOURCE_MAPS": "dist"
+      }
+    }
+  }
+}

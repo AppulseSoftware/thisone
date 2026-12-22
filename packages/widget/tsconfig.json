@@ -1,0 +1,7 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist", "lib": ["ES2024", "DOM", "DOM.Iterable"], "types": [], "jsx": "react-jsx" },
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts"],
+  "references": [{ "path": "../protocol" }, { "path": "../thisone" }, { "path": "../react" }]
+}

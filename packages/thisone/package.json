@@ -1,0 +1,34 @@
+{
+  "name": "@appulse/thisone",
+  "version": "0.1.0",
+  "description": "Pick elements, read their context and take screenshots in any web app or website, production included",
+  "homepage": "https://appulse.software/thisone/",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "!**/*.test.*"
+  ],
+  "dependencies": {
+    "@appulse/thisone-protocol": "workspace:*",
+    "@zumer/snapdom": "^3.11.0",
+    "react-grab": "^0.2.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppulseSoftware/thisone.git",
+    "directory": "packages/thisone"
+  },
+  "sideEffects": false
+}

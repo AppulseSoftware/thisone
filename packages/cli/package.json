@@ -1,0 +1,38 @@
+{
+  "name": "@appulse/thisone-cli",
+  "version": "0.1.0",
+  "description": "Receive comments on your web app in a local Claude Code or Codex session",
+  "homepage": "https://appulse.software/thisone/",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "!**/*.test.*"
+  ],
+  "bin": {
+    "thisone": "./dist/bin.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@appulse/thisone-protocol": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppulseSoftware/thisone.git",
+    "directory": "packages/cli"
+  }
+}

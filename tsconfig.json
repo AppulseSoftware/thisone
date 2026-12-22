@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/protocol" },
+    { "path": "packages/thisone" },
+    { "path": "packages/react" },
+    { "path": "packages/widget" },
+    { "path": "packages/server" },
+    { "path": "packages/cli" },
+    { "path": "packages/vite" }
+  ]
+}

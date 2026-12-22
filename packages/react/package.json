@@ -1,0 +1,49 @@
+{
+  "name": "@appulse/thisone-react",
+  "version": "0.1.0",
+  "description": "Unstyled React parts for commenting on a web app or website, built on UI SDK",
+  "homepage": "https://appulse.software/thisone/",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./popover": {
+      "source": "./src/popover.tsx",
+      "types": "./dist/popover.d.ts",
+      "default": "./dist/popover.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "!**/*.test.*"
+  ],
+  "dependencies": {
+    "@appulse/thisone": "workspace:*",
+    "@ui-sdk/core": "0.1.0-beta.26",
+    "@ui-sdk/react": "0.1.0-beta.26"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppulseSoftware/thisone.git",
+    "directory": "packages/react"
+  },
+  "sideEffects": false
+}

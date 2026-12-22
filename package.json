@@ -1,0 +1,21 @@
+{
+  "name": "thisone-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc -b && pnpm --filter @appulse/thisone-widget run bundle",
+    "test": "vitest run",
+    "test:e2e": "pnpm build && node e2e/loop.mjs && node e2e/local.mjs && node e2e/custom-ui.mjs && node e2e/local-storage.mjs",
+    "dev:server": "pnpm --filter @appulse/thisone-server run dev"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "playwright": "^1.58.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

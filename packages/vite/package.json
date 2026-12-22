@@ -1,0 +1,48 @@
+{
+  "name": "@appulse/thisone-vite",
+  "version": "0.1.0",
+  "description": "Comment on your app in vite dev. Every comment becomes a Claude Code, Codex or Grok Build thread",
+  "homepage": "https://appulse.software/thisone/",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./client.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "widget",
+    "client.d.ts",
+    "!**/*.test.*"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.13",
+    "@appulse/thisone-cli": "workspace:*",
+    "@appulse/thisone-protocol": "workspace:*",
+    "hono": "^4.13.28"
+  },
+  "peerDependencies": {
+    "vite": ">=6"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppulseSoftware/thisone.git",
+    "directory": "packages/vite"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}

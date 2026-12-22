@@ -1,0 +1,51 @@
+{
+  "name": "@appulse/thisone-widget",
+  "version": "0.1.0",
+  "description": "The ready-made Thisone widget: the bar and pins on the page, and the comments in an iframe",
+  "homepage": "https://appulse.software/thisone/",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./page": {
+      "source": "./src/page.tsx",
+      "types": "./dist/page.d.ts",
+      "default": "./dist/page.js"
+    },
+    "./frame": {
+      "source": "./src/frame/mount.tsx",
+      "types": "./dist/frame/mount.d.ts",
+      "default": "./dist/frame/mount.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "!**/*.test.*"
+  ],
+  "scripts": {
+    "bundle": "node scripts/bundle.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.0"
+  },
+  "dependencies": {
+    "@appulse/thisone": "workspace:*",
+    "@appulse/thisone-protocol": "workspace:*",
+    "@appulse/thisone-react": "workspace:*",
+    "@ui-sdk/core": "0.1.0-beta.26",
+    "@ui-sdk/react": "0.1.0-beta.26",
+    "lucide-react": "^1.95.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppulseSoftware/thisone.git",
+    "directory": "packages/widget"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

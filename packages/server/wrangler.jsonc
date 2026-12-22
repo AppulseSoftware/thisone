@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "thisone",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  // thisone.js, widget.js and frame.js, built by @appulse/thisone-widget.
+  "assets": { "directory": "./public" },
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
+  "r2_buckets": [{ "binding": "SCREENSHOTS", "bucket_name": "thisone-screenshots" }],
+  // Logs in your first machine. Use a long random value: openssl rand -base64 32
+  "secrets": { "required": ["THISONE_SETUP_CODE"] }
+}

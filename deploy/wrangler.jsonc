@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "thisone",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  // The widget.
+  "assets": { "directory": "./node_modules/@appulse/thisone-server/public" },
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
+  "r2_buckets": [{ "binding": "SCREENSHOTS", "bucket_name": "thisone-screenshots" }],
+  "secrets": { "required": ["THISONE_SETUP_CODE"] }
+}

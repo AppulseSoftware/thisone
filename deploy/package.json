@@ -1,0 +1,28 @@
+{
+  "name": "thisone",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@appulse/thisone-server": "^0.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "THISONE_SETUP_CODE": {
+        "description": "Logs in your first machine, once. Use at least 20 random characters, for example from `openssl rand -base64 32`, and keep it for `thisone login`."
+      },
+      "SCREENSHOTS": {
+        "description": "Holds the screenshots of comments."
+      },
+      "STORE": {
+        "description": "Holds the comments, people and machines."
+      }
+    }
+  }
+}
